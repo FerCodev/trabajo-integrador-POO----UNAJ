@@ -1,0 +1,33 @@
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\obj\Debug\trabajo_integrador.csprojResolveAssemblyReference.cache
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\bin\Debug\trabajo_integrador.exe
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\bin\Debug\trabajo_integrador.pdb
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\obj\Debug\trabajo_integrador.exe
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\obj\Debug\trabajo_integrador.pdb
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\bin\Debug\itextsharp.dll
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\bin\Debug\itextsharp.xml
+E:\Facultad\2025\CUATRIMESTRE 2\POO\trabajo_integrador\trabajo_integrador\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Canov\Downloads\trabajo_integrador_v3\trabajo_integrador\trabajo_integrador\obj\Debug\trabajo_integrador.exe
+C:\Users\Canov\Downloads\trabajo_integrador_v3\trabajo_integrador\trabajo_integrador\obj\Debug\trabajo_integrador.pdb
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\obj\Debug\trabajo_integrador.csproj.AssemblyReference.cache
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\obj\Debug\trabajo_integrador.csproj.CoreCompileInputs.cache
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\obj\Debug\trabajo_integrador.exe
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\obj\Debug\trabajo_integrador.pdb
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\bin\Debug\trabajo_integrador.exe.config
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\bin\Debug\trabajo_integrador.exe
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\bin\Debug\trabajo_integrador.pdb
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\bin\Debug\itextsharp.dll
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\bin\Debug\itextsharp.xml
+C:\Users\Rodrigo.Plaza\Desktop\Ejecutables\Rodrigo\trabajo_integrador_fede\trabajo_integrador\obj\Debug\trabajo_.B10E1ADC.Up2Date
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\bin\Debug\trabajo_integrador.exe.config
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\bin\Debug\trabajo_integrador.exe
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\bin\Debug\trabajo_integrador.pdb
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\bin\Debug\itextsharp.dll
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\bin\Debug\itextsharp.xml
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\obj\Debug\trabajo_integrador.csproj.AssemblyReference.cache
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\obj\Debug\trabajo_integrador.exe.config
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\obj\Debug\trabajo_integrador.csproj.CoreCompileInputs.cache
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\obj\Debug\trabajo_.B10E1ADC.Up2Date
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\obj\Debug\trabajo_integrador.exe
+C:\Users\Fernando\Downloads\TPnew\trabajo_integrador\obj\Debug\trabajo_integrador.pdb
